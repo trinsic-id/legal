@@ -1,6 +1,6 @@
 # Online Data Processing Agreement
 
-*Last material update: June 15, 2026*
+*Last material update: December 23, 2026*
 
 `THIS DPA SHALL NOT APPLY TO THE EXTENT THAT CUSTOMERS WHO ACCESS AND USE THE SERVICES HAVE ESTABLISHED A SEPARATE, WRITTEN DATA PROTECTION AGREEMENT WITH COMPANY WHICH IS (I) CURRENT, (II) COMPLIANT WITH APPLICABLE REGULATIONS, AND (III) COVERS THE SPECIFIC PERSONAL DATA PROCESSING ACTIVITIES IN QUESTION.`
 
@@ -156,7 +156,7 @@ The capitalized terms used in this DPA have the meanings set forth in this Secti
 | Data Processor                   | Company                                                      |
 | Import/Export                    | Customer is the Data Exporter. Company is the Data Importer. |
 | Categories of data subjects      | End Users of Customer                                        |
-| Categories of personal data      | Name, contact details (phone number, email address), date of birth, full address, document or ID number (e.g. driver’s license, voter ID, passport, national ID numbers), selfie |
+| Categories of personal data      | Identity information (e.g. name, sex, nationality); birth information (e.g. date and place of birth, parents’ names); contact information (e.g. address, phone number, email address); identity document information (e.g. document type, number, issuer, dates, images); national IDs, tax IDs and other identifiers; photos and signatures (e.g. selfie, document portrait); status information (e.g. marital, student, immigration, legal capacity or politically exposed status); bank account information (e.g. account number, bank or branch code, IBAN); device information (e.g. IP address); other identity attributes that Customer provides or requests or an ID Provider returns |
 | Nature and purpose of processing | Data is processed solely to deliver the Services contemplated in the Main Agreement and any Order, namely to verify and/or enrich the personal data transferred to Company using an ID Provider. Processing may include transfer, transformation, storage, and deletion of data. |
 | Frequency of processing          | Continuous                                                   |
 | Duration of processing           | Personal data will be retained in accordance with Company’s retention policies, which are configured by Customer through Company’s Services, and in any case for only as long as is required to meet Company’s legal, regulatory and operational requirements and as necessary to perform services. |
@@ -170,7 +170,7 @@ The capitalized terms used in this DPA have the meanings set forth in this Secti
 | Sub-Processor                    | Company                                                      |
 | Import/Export                    | Customer is the Data Exporter. Company is the Data Importer. |
 | Categories of data subjects      | Data subjects are End Users who are engaging with an End Customer who requires the End User to verify certain personal data through the Services. |
-| Categories of personal data      | Name, contact details (phone number, email address), date of birth, full address, document or ID number (e.g. driver’s license, voter ID, passport, national ID numbers), selfie |
+| Categories of personal data      | Identity information (e.g. name, sex, nationality); birth information (e.g. date and place of birth, parents’ names); contact information (e.g. address, phone number, email address); identity document information (e.g. document type, number, issuer, dates, images); national IDs, tax IDs and other identifiers; photos and signatures (e.g. selfie, document portrait); status information (e.g. marital, student, immigration, legal capacity or politically exposed status); bank account information (e.g. account number, bank or branch code, IBAN); device information (e.g. IP address); other identity attributes that Customer provides or requests or an ID Provider returns |
 | Nature and purpose of processing | Data is processed solely to deliver the Services contemplated in the Main Agreement and any Order, namely to verify and/or enrich the personal data transferred to Company using an ID Provider. Processing may include transfer, transformation, storage, and deletion of data. |
 | Frequency of processing          | Continuous                                                   |
 | Duration of processing           | Personal data will be retained in accordance with Company’s retention policies, which are configured by Customer through Company’s Services, and in any case for only as long as is required to meet Company’s legal, regulatory and operational requirements and as necessary to perform services. |
