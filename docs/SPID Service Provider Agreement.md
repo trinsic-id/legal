@@ -1,8 +1,8 @@
-# SPID Participation Agreement
+# SPID Service Provider Agreement
 
 *Last material update: December 29, 2026*
 
-This SPID Participation Agreement (“**SPID Agreement**”) is executed electronically by the organization identified as the service provider in the request to activate SPID (“**Client**”) in favor of Trinsic Technologies, B.V., a Netherlands company (“**Aggregator**”) (each a “**Party**” and collectively the “**Parties**”), for the purpose of formally recognizing the relationship between the Parties and confirming understanding of the obligations arising under governing law in connection with the registration and ongoing use of digital identity systems (Sistema Pubblico di Identità Digitale or “**SPID**”).
+This SPID Service Provider Agreement (“**SPID Agreement**”) is executed electronically by the organization identified as the service provider in the request to activate SPID (“**Client**”) in favor of Trinsic Technologies, B.V., a Netherlands company (“**Aggregator**”) (each a “**Party**” and collectively the “**Parties**”), for the purpose of formally recognizing the relationship between the Parties and confirming understanding of the obligations arising under governing law in connection with the registration and ongoing use of digital identity systems (Sistema Pubblico di Identità Digitale or “**SPID**”).
 
 ### 1. Relationship Between Relevant Parties
 
