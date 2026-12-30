@@ -1,8 +1,8 @@
 # ConnectID End-User Terms of Service
 
-*Last material update: September 14, 2026*
+*Last material update: December 29, 2026*
 
-These terms govern the Identity Service provided to you as an individual customer, member, client or service recipient and are between you, Trinsic Technologies, Inc. (“**Company**”), and the business identified as the recipient in your ConnectID verification journey (the “**Beneficiary**”). Company is the Beneficiary’s Representative, authorized to perform ConnectID transactions on its behalf.
+These terms govern the Identity Service provided to you as an individual customer, member, client or service recipient and are between you, Trinsic Technologies Australia Pty Ltd (ABN 77 703 195 126) (“**Company**”), and the business identified as the recipient in your ConnectID verification journey (the “**Beneficiary**”). Company is the Beneficiary’s Representative, authorized to perform ConnectID transactions on its behalf.
 
 ### 1. The Identity Service
 
