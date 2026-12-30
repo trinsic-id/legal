@@ -24,5 +24,5 @@ Trinsic may also engage its Affiliate(s) listed below as a Sub-Processor to deli
 | **Name** | **Registered Address** | **Country** |
 | --- | --- | --- |
 | Trinsic Europe Ltd. | Fourth Floor St James House, St James' Square, Cheltenham, England, GL50 3PR | United Kingdom |
-| Trinsic Technologies EU B.V. | Vlierweg 12, 1032 LG Amsterdam | Netherlands |
+| Trinsic Technologies B.V. | Vlierweg 12, 1032 LG Amsterdam | Netherlands |
 | Trinsic Technologies Australia Pty Ltd | Office 4, 20 Welch Street, Southport QLD 4215, Australia | Australia |
